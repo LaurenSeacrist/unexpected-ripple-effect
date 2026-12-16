@@ -41,7 +41,6 @@ export const article = {
       { text: "This book made me ponder a lot about things." },
       { text: "Years of masking, judgment, and painful experiences had made it difficult to separate my own identity from what other people had told me I should be. I could highly empathize with another autistic person's pain, yet extending that same level empathy or some empathy at all toward myself felt much harder." },
       { text: "Could I show compassion to the little girl who had been made to feel that her natural interests and ways of being were unacceptable? Could I begin to enjoy what mattered to me without apologizing for it?" },
-      { text: "I did not suddenly have all the answers. However I started making room for those unanswered questions. I have a full thorough review here." },
       { heading: "Recognizing the Patterns in Pete's Other Books", text: "As I continued exploring Pete's writing including Untypical and Different Minds I noticed themes that echoed the questions I had been asking through these other experiences." },
       { image: "pete-wharmby-books.png", imageAlt: "A Shy Guy figure presenting Pete Wharmby's books What I Want to Talk About, Untypical, and Different Minds beside a game controller" },
       { text: "Different Minds, with its focus on autistic children and education, was especially meaningful because of my own experiences of being criticized, bullied, excluded and misunderstood in special education, or in regular classes as well." },
